@@ -39,7 +39,8 @@ nav a.ativo{background:var(--rosa);color:var(--vinho2)}
 .hero h1{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(3rem,7.5vw,7rem);line-height:.95;margin:0;letter-spacing:-.02em}
 .esq{justify-self:end;text-align:right}
 .dir{justify-self:start}
-.arco{position:relative;aspect-ratio:3/4.2;border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:0 40px 80px rgba(107,39,55,.18)}
+.arco{position:relative;aspect-ratio:3/4.2}
+.foto-arco{position:absolute;inset:0;border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:0 40px 80px rgba(107,39,55,.18)}
 .arco img{width:100%;height:100%;object-fit:cover;transform:scale(1.1);animation:volta 2.2s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes volta{to{transform:scale(1)}}
 .selo{position:absolute;left:-50px;bottom:40px;width:120px;height:120px;border-radius:50%;background:var(--branco);display:grid;place-items:center;box-shadow:0 10px 30px rgba(107,39,55,.15)}
@@ -133,7 +134,7 @@ blockquote footer b{color:var(--texto);display:block}
 <div class="hero" id="inicio">
 <h1 class="esq rv">Beleza<br>com <span class="it">calma</span></h1>
 <div class="arco rv d1">
-<img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900&fm=webp&q=72" alt="Cliente com cabelo escovado (imagem ilustrativa)" fetchpriority="high">
+<div class="foto-arco"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900&fm=webp&q=72" alt="Cliente com cabelo escovado (imagem ilustrativa)" fetchpriority="high"></div>
 <div class="selo" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><path id="c" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text><textPath href="#c">MEIRELES • FORTALEZA • AGENDE JÁ • </textPath></text></svg><b>✿</b></div>
 </div>
 <div class="dir rv d2">
