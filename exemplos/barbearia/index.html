@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Barbearia Exemplo – Barbearia em Aldeota, Fortaleza | Agende no WhatsApp</title>
+<meta name="description" content="Barbearia Exemplo: corte, barba e acabamento em Aldeota, Fortaleza. Agende no WhatsApp em 1 minuto.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Barbearia Exemplo – Barbearia em Aldeota">
+<meta property="og:description" content="Modelo de site para barbearia: serviços, horários, mapa e agendamento pelo WhatsApp em um toque.">
+<meta property="og:url" content="https://chipper-palevioletred-bison-39.hostingersite.com/barbearia-exemplo-fortaleza/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1200&h=630&fit=crop&fm=jpg&q=70">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0F0F0F;--surface:#1A1A1A;--text:#F5F1E8;--text-2:#B8B2A7;--accent:#C8A24A;--on-accent:#0F0F0F;
+  --wa:#1A7F4B;--on-wa:#fff;--font-title:"Bebas Neue",Impact,sans-serif;--font-body:Inter,system-ui,sans-serif;--radius:12px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font:400 1.0625rem/1.6 var(--font-body);background:var(--bg);color:var(--text);padding-bottom:80px}
+h1,h2,h3{font-family:var(--font-title);line-height:1.05;letter-spacing:.01em}
+h2{font-size:clamp(2rem,7vw,3rem);margin-bottom:.4em}
+a{color:inherit}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+.demo{background:var(--accent);color:var(--on-accent);text-align:center;font-size:.8rem;padding:6px 12px;font-weight:600}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid color-mix(in srgb,var(--text) 10%,transparent)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+header b{font-family:var(--font-title);font-size:1.4rem;color:var(--accent)}
+header nav a{text-decoration:none;color:var(--text-2);margin-left:18px;font-size:.95rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:14px 24px;border-radius:999px;
+  background:var(--wa);color:var(--on-wa);font-weight:600;text-decoration:none;transition:transform .15s,filter .15s}
+.btn:active{transform:scale(.97)}
+@media (hover:hover){.btn:hover{filter:brightness(1.1);transform:translateY(-2px)}}
+.btn svg{width:22px;height:22px;fill:currentColor}
+.btn-ghost{background:transparent;color:var(--text);border:1px solid color-mix(in srgb,var(--text) 35%,transparent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+/* HERO */
+.hero{position:relative;min-height:100vh;min-height:calc(100svh - 90px);display:grid;align-content:end;padding:40px 0 48px;isolation:isolate;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgb(0 0 0/.25) 0%,rgb(0 0 0/.85) 75%)}
+.hero h1{font-size:clamp(2.6rem,10vw,5rem);color:#fff;max-width:14ch}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#e8e4dc;max-width:46ch;margin:14px 0 24px}
+.selos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.selo{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;font-weight:600;padding:6px 12px;border-radius:999px;
+  background:rgb(0 0 0/.45);color:#fff;border:1px solid rgb(255 255 255/.2)}
+[hidden]{display:none!important}
+.dot{width:8px;height:8px;border-radius:50%;background:#3ddc84;animation:pulse 1.6s infinite}
+.dot.off{background:#e05252;animation:none}
+@keyframes pulse{50%{opacity:.3}}
+.hero .btn-ghost{color:#fff;border-color:rgb(255 255 255/.55)}
+.split .hero .btn-ghost,.editorial .hero .btn-ghost{color:var(--text);border-color:color-mix(in srgb,var(--text) 35%,transparent)}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero small{display:block;color:#cfc9bf;margin-top:10px;font-size:.85rem}
+section{padding:72px 0}
+.sub{color:var(--text-2);margin-bottom:32px;max-width:52ch}
+/* SERVIÇOS */
+.servicos{list-style:none;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.servicos li{background:var(--surface);border-radius:var(--radius);padding:20px;display:grid;grid-template-columns:1fr auto;gap:4px 12px;
+  border:1px solid color-mix(in srgb,var(--text) 8%,transparent)}
+.servicos h3{font-size:1.35rem}
+.servicos p{color:var(--text-2);font-size:.95rem;grid-column:1/-1}
+.servicos .tag{color:var(--accent);font-weight:600;font-size:.9rem;align-self:center}
+.servicos a{grid-column:1/-1;color:var(--accent);font-weight:600;text-decoration:none;margin-top:6px;min-height:32px}
+/* AVALIAÇÕES */
+.nota{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:var(--surface);border-radius:var(--radius);padding:28px}
+.nota strong{font-family:var(--font-title);font-size:4rem;line-height:1;color:var(--accent)}
+.estrelas{color:var(--accent);font-size:1.3rem;letter-spacing:2px}
+/* PASSOS */
+.passos{counter-reset:p;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));list-style:none}
+.passos li{counter-increment:p;background:var(--surface);border-radius:var(--radius);padding:22px}
+.passos li::before{content:counter(p);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;
+  background:var(--accent);color:var(--on-accent);font-weight:700;margin-bottom:12px}
+/* LOCAL */
+.local{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:start}
+.mapa{aspect-ratio:4/3;border-radius:var(--radius);background:var(--surface);display:grid;place-items:center;gap:10px;overflow:hidden;
+  border:1px solid color-mix(in srgb,var(--text) 10%,transparent)}
+.mapa iframe{width:100%;height:100%;border:0}
+.horas{list-style:none;margin:12px 0}
+.horas li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid color-mix(in srgb,var(--text) 10%,transparent);color:var(--text-2)}
+/* FAQ */
+details{background:var(--surface);border-radius:var(--radius);padding:18px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;min-height:28px}
+details p{color:var(--text-2);margin-top:10px}
+.final{text-align:center;background:var(--surface)}
+.final .sub{margin-inline:auto}
+footer{text-align:center;padding:28px 20px;color:var(--text-2);font-size:.9rem}
+/* BARRA FIXA */
+.wa-bar{position:fixed;inset:auto 0 0;z-index:30;min-height:56px;padding:12px 16px max(12px,env(safe-area-inset-bottom));
+  background:var(--wa);color:#fff;font-weight:600;display:flex;justify-content:center;align-items:center;gap:.5rem;text-decoration:none;
+  transform:translateY(110%);transition:transform .3s}
+.wa-bar.on{transform:none}
+.wa-bar svg{width:22px;fill:#fff}
+@media (min-width:768px){.wa-bar{display:none}body{padding-bottom:0}}
+@media (max-width:600px){header nav{display:none}}
+
+/* DESTAQUES */
+.destaques{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.destaques div{padding:22px;border-radius:var(--radius);background:var(--surface);border:1px solid color-mix(in srgb,var(--text) 8%,transparent)}
+.destaques svg{width:34px;height:34px;stroke:var(--accent);fill:none;stroke-width:1.8;margin-bottom:10px}
+.destaques h3{font-size:1.3rem;margin-bottom:4px}
+.destaques p{color:var(--text-2);font-size:.95rem}
+.fala{font-size:.85rem;color:var(--text-2);margin-top:18px}
+/* VARIANTE SPLIT */
+.split .hero{min-height:auto;padding:48px 0 56px;background:var(--bg)}
+.split .hero::after{display:none}
+.split .hero{display:block}.split .hero .wrap{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media (min-width:820px){.split .hero .wrap{grid-template-columns:1fr 1fr}}
+.split .arte{max-width:460px;width:100%}
+.split .hero h1{color:var(--text)}
+.split .hero p,.split .hero small{color:var(--text-2)}
+.split .hero .selo{background:var(--surface);color:var(--text);border-color:color-mix(in srgb,var(--text) 15%,transparent)}
+.split .arte{border-radius:24px;overflow:hidden;aspect-ratio:1;background:var(--surface)}
+.split .arte svg{width:100%;height:100%;display:block}
+.split .btn-ghost{color:var(--text)}
+/* VARIANTE EDITORIAL */
+.editorial .hero{min-height:auto;padding:56px 0 0;background:var(--bg);display:block}
+.editorial .hero::after{display:none}
+.editorial .hero h1{color:var(--text);overflow-wrap:break-word;font-size:clamp(2.6rem,11vw,7rem);max-width:none;line-height:.9}
+.editorial .hero p,.editorial .hero small{color:var(--text-2)}
+.editorial .hero .selo{background:transparent;color:var(--text);border-color:var(--accent)}
+.editorial .faixa{margin-top:40px;border-block:1px solid var(--accent);overflow:hidden;white-space:nowrap}
+.editorial .faixa span{display:inline-block;padding:14px 0;font-family:var(--font-title);font-size:1.4rem;color:var(--accent);animation:corre 22s linear infinite}
+@keyframes corre{to{transform:translateX(-50%)}}
+.editorial .hero img.foto{position:static;z-index:auto;height:auto;margin-top:0;aspect-ratio:16/9;max-height:70vh;width:100%;object-fit:cover;display:block}
+.editorial .btn-ghost{color:var(--text)}
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(12px);transition:opacity .5s,transform .5s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"Barbearia Exemplo","url":"https://chipper-palevioletred-bison-39.hostingersite.com/barbearia-exemplo-fortaleza/","telephone":"+558591332837",
+ "address":{"@type":"PostalAddress","streetAddress":"Rua Exemplo, 100","addressLocality":"Fortaleza","addressRegion":"CE","addressCountry":"BR"}}
+</script>
+</head>
+<body class="split">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.2.6 4.4 1.7 6.3L3 29l7.2-1.9c1.8 1 3.9 1.5 5.9 1.5 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.3 1.1 1.1-4.2-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.1 9.9 10 5.1 16 5.1s10.9 4.9 10.9 10.9-4.9 10.2-10.9 10.2zm6-8.1c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.1.9 2.9.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></symbol></svg>
+
+<div class="demo">Modelo de demonstração · negócio e conteúdo fictícios · por Vini Digital</div>
+<header><div class="wrap"><b>Barbearia Exemplo</b>
+  <nav><a href="#servicos">Serviços</a><a href="#local">Onde fica</a><a href="#faq">Dúvidas</a></nav></div></header>
+
+<main>
+<section class="hero"><div class="wrap"><div><div class="selos"><span class="selo js-aberto" hidden><i class="dot"></i><span></span></span></div><h1>Corte na régua, sem fila</h1><p>Modelo de site para barbearia: serviços, horários, mapa e agendamento pelo WhatsApp em um toque.</p><div class="acoes"><a class="btn js-wa" href="https://wa.me/558591332837?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg><use href="#wa"/></svg>Agendar pelo WhatsApp</a><a class="btn btn-ghost" href="#servicos">Ver serviços ↓</a></div><small>Resposta rápida em horário de atendimento</small></div><div class="arte"><svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustração de barbearia">
+<rect width="400" height="400" fill="#1A1A1A"/>
+<circle cx="300" cy="90" r="120" fill="#C8A24A" opacity=".12"/><circle cx="80" cy="340" r="90" fill="#C8A24A" opacity=".08"/>
+<defs><clipPath id="p"><rect x="170" y="70" width="60" height="260" rx="30"/></clipPath></defs>
+<rect x="170" y="70" width="60" height="260" rx="30" fill="#F5F1E8"/>
+<g clip-path="url(#p)"><rect x="170" y="40" width="60" height="22" fill="#C8A24A" transform="skewY(-20) translate(0,60)"/><rect x="170" y="92" width="60" height="22" fill="#C8A24A" transform="skewY(-20) translate(0,60)"/><rect x="170" y="144" width="60" height="22" fill="#C8A24A" transform="skewY(-20) translate(0,60)"/><rect x="170" y="196" width="60" height="22" fill="#C8A24A" transform="skewY(-20) translate(0,60)"/><rect x="170" y="248" width="60" height="22" fill="#C8A24A" transform="skewY(-20) translate(0,60)"/><rect x="170" y="300" width="60" height="22" fill="#C8A24A" transform="skewY(-20) translate(0,60)"/><rect x="170" y="352" width="60" height="22" fill="#C8A24A" transform="skewY(-20) translate(0,60)"/></g>
+<rect x="158" y="52" width="84" height="24" rx="12" fill="#C8A24A"/><rect x="158" y="324" width="84" height="24" rx="12" fill="#C8A24A"/>
+<g transform="translate(270 250) rotate(-30)" fill="none" stroke="#F5F1E8" stroke-width="7" stroke-linecap="round">
+<circle cx="0" cy="0" r="18"/><circle cx="0" cy="56" r="18"/><path d="M14 10 L90 -40 M14 46 L90 -10"/></g>
+<g fill="#C8A24A"><circle cx="70" cy="110" r="5"/><circle cx="95" cy="140" r="3"/><circle cx="330" cy="330" r="4"/></g>
+</svg></div></div></section>
+
+<section><div class="wrap reveal"><h2>O que o site mostra</h2><div class="destaques"><div><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg><h3>Serviços e preços</h3><p>Corte, barba e combos à vista do cliente.</p></div><div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><h3>Agenda no WhatsApp</h3><p>O cliente chama com a mensagem pronta.</p></div><div><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><h3>Avaliações</h3><p>As notas do Google em destaque.</p></div></div><p class="fala">Modelo de demonstração: nome, avaliações e endereço são fictícios.</p></div></section>
+
+<section id="servicos"><div class="wrap reveal">
+  <h2>Serviços</h2>
+  <p class="sub">Toque em "Agendar este" e o serviço já vai escrito na mensagem.</p>
+  <ul class="servicos"><li><h3>Corte</h3><span class="tag">≈ 40 min</span><p>Degradê, social ou na tesoura.</p><a class="js-wa" data-servico="Corte" href="https://wa.me/558591332837?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio.">Agendar este →</a></li><li><h3>Barba</h3><span class="tag">≈ 30 min</span><p>Toalha quente, navalha e hidratação.</p><a class="js-wa" data-servico="Barba" href="https://wa.me/558591332837?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio.">Agendar este →</a></li><li><h3>Corte + Barba</h3><span class="tag">Combo</span><p>O pacote completo para sair renovado.</p><a class="js-wa" data-servico="Corte + Barba" href="https://wa.me/558591332837?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio.">Agendar este →</a></li><li><h3>Sobrancelha</h3><span class="tag">≈ 10 min</span><p>Acabamento na navalha.</p><a class="js-wa" data-servico="Sobrancelha" href="https://wa.me/558591332837?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio.">Agendar este →</a></li></ul>
+</div></section>
+
+
+
+<section><div class="wrap reveal">
+  <h2>Como agendar</h2>
+  <ol class="passos"><li><strong>Toque no botão</strong><p class="sub" style="margin:4px 0 0">O WhatsApp abre com a mensagem pronta.</p></li><li><strong>Diga serviço e horário</strong><p class="sub" style="margin:4px 0 0">Escolha o dia que fica melhor para você.</p></li><li><strong>Receba a confirmação</strong><p class="sub" style="margin:4px 0 0">É só chegar na hora marcada.</p></li></ol>
+</div></section>
+
+<section id="local"><div class="wrap local reveal">
+  <div>
+    <h2>Onde fica</h2>
+    <p class="sub" style="margin-bottom:12px">Rua Exemplo, 100 – Aldeota, Fortaleza/CE</p>
+    <p class="sub">Segunda a sábado, das 9h às 20h.</p>
+    <p style="margin:16px 0"><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Barbearia%20Exemplo%2C%20Rua%20Exemplo%2C%20100%20%E2%80%93%20Aldeota%2C%20Fortaleza/CE" target="_blank" rel="noopener">Como chegar</a></p>
+  </div>
+  <div class="mapa"><button class="btn btn-ghost js-mapa" type="button">Ver mapa</button></div>
+</div></section>
+
+<section id="faq"><div class="wrap reveal">
+  <h2>Dúvidas</h2>
+  <details><summary>Preciso agendar ou posso chegar na hora?</summary><p>Agendando pelo WhatsApp você garante o horário e não espera.</p></details><details><summary>E se eu me atrasar?</summary><p>Avise pelo WhatsApp que a gente tenta encaixar.</p></details><details><summary>Quais formas de pagamento?</summary><p>Consulte pelo WhatsApp as formas aceitas.</p></details>
+</div></section>
+
+<section class="final"><div class="wrap reveal">
+  <h2>Bora marcar seu horário?</h2>
+  <p class="sub">Leva menos de um minuto.</p>
+  <a class="btn js-wa" href="https://wa.me/558591332837?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg><use href="#wa"/></svg>Agendar agora pelo WhatsApp</a>
+</div></section>
+</main>
+
+<footer>© 2026 Barbearia Exemplo · Aldeota, Fortaleza</footer>
+<a class="wa-bar js-wa" href="https://wa.me/558591332837?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+
+<script>
+const SITE={whats:"558591332837",base:"Olá! Vim pelo site e quero agendar um horário.",serv:" Serviço: {s}.",fim:" Dia/horário de preferência: ",horarios:null,mapa:"Barbearia%20Exemplo%2C%20Rua%20Exemplo%2C%20100%20%E2%80%93%20Aldeota%2C%20Fortaleza/CE"};
+document.querySelectorAll(".js-wa").forEach(a=>{const s=a.dataset.servico;
+  a.href=`https://wa.me/${SITE.whats}?text=${encodeURIComponent(SITE.base+(s?SITE.serv.replace("{s}",s):"")+SITE.fim)}`});
+const bar=document.querySelector(".wa-bar");
+new IntersectionObserver(([e])=>bar.classList.toggle("on",!e.isIntersecting)).observe(document.querySelector(".hero"));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -10% 0px"});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+document.querySelector(".js-mapa").onclick=e=>{e.currentTarget.parentElement.innerHTML=
+  `<iframe src="https://www.google.com/maps?q=${SITE.mapa}&output=embed" width="600" height="450" loading="lazy" title="Mapa"></iframe>`};
+if(SITE.horarios){const p=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Fortaleza",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  const h=SITE.horarios[p.weekday],now=p.hour+":"+p.minute,el=document.querySelector(".js-aberto");
+  const open=h&&now>=h[0]&&now<h[1];el.querySelector("span").textContent=open?`Aberto agora · até ${h[1]}`:"Fechado agora";
+  if(!open)el.querySelector(".dot").classList.add("off");el.hidden=false}
+</script>
+</body>
+</html>

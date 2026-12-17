@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vini Digital – Tecnologia para pequenos negócios</title>
+<meta name="description" content="Atendimento automático no WhatsApp, sites, integração de sistemas e análise de dados para pequenos negócios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#2563EB;--azul2:#1D4ED8;--tinta:#0F172A;--cinza:#475569;--fundo:#F5F7FA;--amarelo:#CA8A04}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,sans-serif;color:var(--tinta);background:#fff;line-height:1.55}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header{padding:20px 0}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tinta);font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px}
+.logo i{width:40px;height:40px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-style:normal;font-size:20px;letter-spacing:-1px}
+.logo i b{color:#FDE047}.logo span{color:var(--azul)}.logo em{color:var(--amarelo);font-style:normal}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--azul);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:12px;min-height:48px}
+.btn:hover{background:var(--azul2)}.btn svg{width:20px;height:20px}
+.btn-sec{background:#fff;color:var(--azul);border:2px solid var(--azul)}.btn-sec:hover{background:#EFF6FF}
+.hero{padding:56px 0 72px;background:linear-gradient(#fff,var(--fundo))}
+.hero h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.1;margin:0 0 20px;max-width:16ch}
+.hero p{font-size:1.2rem;color:var(--cinza);max-width:56ch;margin:0 0 28px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+section{padding:64px 0}h2{font-family:'Space Grotesk',sans-serif;font-size:2rem;margin:0 0 12px}.sub{color:var(--cinza);margin:0 0 32px;max-width:60ch}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--fundo);border-radius:16px;padding:28px}.card.destaque{background:var(--tinta);color:#fff}.card.destaque p{color:#CBD5E1}
+.card svg{width:36px;height:36px;color:var(--azul)}.card.destaque svg{color:#FDE047}
+.card h3{font-family:'Space Grotesk',sans-serif;font-size:1.25rem;margin:14px 0 8px}.card p{margin:0;color:var(--cinza)}
+.tag{display:inline-block;font-size:.8rem;font-weight:600;background:#FDE047;color:var(--tinta);padding:3px 10px;border-radius:99px;margin-bottom:6px}
+.passos{counter-reset:p;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:0;list-style:none}
+.passos li{counter-increment:p;padding:24px;border:2px solid #E2E8F0;border-radius:16px}.passos li::before{content:counter(p);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--azul);color:#fff;font-weight:700;margin-bottom:12px}
+.passos h3{margin:0 0 6px;font-size:1.1rem}.passos p{margin:0;color:var(--cinza)}
+.final{background:var(--azul);color:#fff;text-align:center}.final h2{color:#fff}.final p{color:#DBEAFE;margin:0 auto 28px;max-width:52ch}.final .btn{background:#fff;color:var(--azul)}.final .btn:hover{background:#EFF6FF}
+footer{padding:28px 0;color:var(--cinza);font-size:.9rem}footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.zap{position:fixed;right:18px;bottom:18px;width:60px;height:60px;border-radius:50%;background:#16A34A;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.2)}.zap svg{width:30px;height:30px;color:#fff}
+.precos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;align-items:stretch}
+.plano{border:2px solid #E2E8F0;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px}.plano.top{border-color:var(--azul);box-shadow:0 10px 30px rgba(37,99,235,.15)}
+.plano h3{font-family:'Space Grotesk',sans-serif;margin:0;font-size:1.25rem}.valor{font-family:'Space Grotesk',sans-serif;font-size:2rem;font-weight:700}.valor small{font-size:1rem;color:var(--cinza);font-weight:500}
+.plano ul{margin:0;padding-left:20px;color:var(--cinza);flex-grow:1}.plano .btn{justify-content:center}
+.extra{margin-top:20px;color:var(--cinza)}
+.exemplos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.ex{display:block;text-decoration:none;color:var(--tinta);background:#fff;border-radius:16px;padding:28px;border:2px solid #E2E8F0}.ex:hover{border-color:var(--azul)}
+.ex b{font-family:'Space Grotesk',sans-serif;font-size:1.2rem}.ex span{display:block;color:var(--cinza);margin-top:6px}.ex em{display:inline-block;margin-top:12px;color:var(--azul);font-style:normal;font-weight:600}
+details{border-bottom:1px solid #E2E8F0;padding:16px 0}summary{cursor:pointer;font-weight:600;font-size:1.05rem}details p{color:var(--cinza);margin:10px 0 0}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.3-.2Z"/></symbol></svg>
+<header><div class="wrap">
+<a class="logo" href="#"><i>v<b>_</b></i>vini<span>.digital</span><em>_</em></a>
+<a class="btn" href="https://wa.me/558591332837?text=Oi%20Vinicius!%20Vim%20pelo%20site%20da%20Vini%20Digital."><svg><use href="#wa"/></svg>Falar no WhatsApp</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<h1>Seu negócio respondendo cliente até quando você está ocupado</h1>
+<p>Sou o Vinicius, da Vini Digital. Ajudo pequenos negócios a atender melhor e vender mais com atendimento automático no WhatsApp, sites, integrações e dados.</p>
+<div class="acoes">
+<a class="btn" href="https://wa.me/558591332837?text=Oi%20Vinicius!%20Quero%20saber%20como%20automatizar%20meu%20atendimento."><svg><use href="#wa"/></svg>Quero automatizar meu atendimento</a>
+<a class="btn btn-sec" href="#precos">Ver preços</a>
+</div>
+</div></section>
+<section id="servicos"><div class="wrap">
+<h2>O que eu faço pelo seu negócio</h2>
+<p class="sub">Comece pelo que mais dói hoje. Se precisar de outra coisa, é só perguntar.</p>
+<div class="grade">
+<div class="card destaque"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1-4.8A8 8 0 1 1 21 12Z"/><path d="M9 11h6M9 14h4"/></svg><span class="tag">Mais procurado</span><h3>Atendimento automático no WhatsApp</h3><p>Boas-vindas, lista de preços, respostas rápidas e agendamento. Seu cliente é atendido na hora, mesmo quando você não pode responder.</p></div>
+<div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg><h3>Site profissional</h3><p>Uma página do seu negócio com serviços, avaliações, mapa e botão de WhatsApp. Abre rápido no celular.</p></div>
+<div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 7h8M8 17h8"/><circle cx="5" cy="7" r="2"/><circle cx="19" cy="17" r="2"/><path d="M5 9v4a4 4 0 0 0 4 4"/></svg><h3>Integração de sistemas</h3><p>Conecto agenda, planilhas e WhatsApp para as tarefas repetidas acontecerem sozinhas.</p></div>
+<div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><h3>Análise de dados</h3><p>Relatórios simples de vendas, clientes e agendamentos para você decidir com números na mão.</p></div>
+</div>
+</div></section>
+<section id="precos"><div class="wrap">
+<h2>Preços</h2>
+<p class="sub">Sem fidelidade. Você paga metade para começar e metade na entrega, por Pix.</p>
+<div class="precos">
+<div class="plano top"><span class="tag" style="align-self:flex-start">Mais procurado</span><h3>Atendimento automático no WhatsApp</h3><div class="valor">R$ 97 <small>instalação</small></div><div>+ R$ 49/mês · <b>1º mês grátis</b></div>
+<ul><li>Boas-vindas e mensagem de ausência</li><li>Respostas rápidas (preço, horário, endereço)</li><li>Catálogo de serviços no WhatsApp</li><li>Etiquetas para organizar clientes</li><li>Ajustes inclusos na mensalidade</li></ul>
+<a class="btn" href="https://wa.me/558591332837?text=Oi%20Vinicius!%20Quero%20o%20atendimento%20autom%C3%A1tico."><svg><use href="#wa"/></svg>Quero esse</a></div>
+<div class="plano"><h3>Site profissional</h3><div class="valor">R$ 297</div><div>1 ano no ar · nome do site incluso</div>
+<ul><li>Serviços, avaliações e mapa</li><li>Botão de WhatsApp em todo lugar</li><li>Rápido no celular</li><li>1º mês de ajustes grátis</li></ul>
+<a class="btn btn-sec" href="https://wa.me/558591332837?text=Oi%20Vinicius!%20Quero%20um%20site."><svg><use href="#wa"/></svg>Quero um site</a></div>
+<div class="plano"><h3>Pacote Completo</h3><div class="valor">R$ 347</div><div>+ R$ 49/mês · <b>1º mês grátis</b></div>
+<ul><li>Atendimento automático no WhatsApp</li><li>Site profissional</li><li>Perfil do Google organizado</li></ul>
+<a class="btn btn-sec" href="https://wa.me/558591332837?text=Oi%20Vinicius!%20Quero%20o%20pacote%20completo."><svg><use href="#wa"/></svg>Quero o completo</a></div>
+</div>
+<p class="extra">Integração de sistemas e análise de dados: sob orçamento. Me conta o que você precisa.</p>
+</div></section>
+<section style="background:var(--fundo)"><div class="wrap">
+<h2>Veja exemplos</h2>
+<p class="sub">Modelos de demonstração com negócios fictícios, para você ver como fica.</p>
+<div class="exemplos">
+<a class="ex" href="exemplos/barbearia/"><b>Barbearia Exemplo</b><span>Site para barbearia com agenda pelo WhatsApp</span><em>Abrir exemplo →</em></a>
+<a class="ex" href="exemplos/salao/"><b>Studio Demo Beleza</b><span>Site para salão de beleza</span><em>Abrir exemplo →</em></a>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2>Como funciona</h2>
+<p class="sub">Sem complicação e sem você precisar entender de tecnologia.</p>
+<ol class="passos">
+<li><h3>Conversa rápida</h3><p>Você me conta como é seu atendimento hoje e o que mais toma seu tempo.</p></li>
+<li><h3>Eu monto</h3><p>Preparo a solução e te mostro funcionando antes de qualquer compromisso.</p></li>
+<li><h3>Você usa</h3><p>Fica tudo pronto no seu celular, e eu continuo por perto para ajustes.</p></li>
+</ol>
+</div></section>
+<section><div class="wrap">
+<h2>Perguntas frequentes</h2>
+<details><summary>Preciso de computador?</summary><p>Não. Tudo funciona no seu celular, no WhatsApp Business, que é gratuito.</p></details>
+<details><summary>Como funciona o primeiro mês grátis?</summary><p>Você paga só a instalação. A mensalidade de R$ 49 começa no segundo mês, se você quiser continuar.</p></details>
+<details><summary>E se eu quiser cancelar?</summary><p>Sem multa e sem fidelidade. É só me avisar pelo WhatsApp.</p></details>
+<details><summary>Como eu pago?</summary><p>Por Pix: metade para começar e metade na entrega.</p></details>
+<details><summary>Você atende fora de Fortaleza?</summary><p>Sim. Tudo é feito online, para qualquer cidade do Brasil.</p></details>
+</div></section>
+<section class="final"><div class="wrap">
+<h2>Bora deixar seu atendimento no automático?</h2>
+<p>Me chama no WhatsApp e eu te mostro, sem compromisso, como ficaria no seu negócio.</p>
+<a class="btn" href="https://wa.me/558591332837?text=Oi%20Vinicius!%20Quero%20ver%20como%20ficaria%20no%20meu%20neg%C3%B3cio."><svg><use href="#wa"/></svg>Chamar no WhatsApp</a>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Vini Digital · Vinicius Moreira · Fortaleza, CE</span><span>WhatsApp: (85) 9133-2837</span></div></footer>
+<a class="zap" href="https://wa.me/558591332837" aria-label="Falar no WhatsApp"><svg><use href="#wa"/></svg></a>
+</body>
+</html>
